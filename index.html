@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html class="light" lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Siberian Editorial | Английский для профессионалов в Иркутске</title>
+    <style>
+        /* Скрываем body с самого первого кадра, чтобы при F5 не мелькал верх
+           страницы до того, как браузер восстановит сохранённую позицию скролла
+           (например, на футере). Класс .loaded вешается из animation.js после load.
+           БЕЗ transition — иначе плавное появление body «съедает» начало
+           GSAP-анимаций меню и hero. */
+        body { opacity: 0; }
+        body.loaded { opacity: 1; }
+    </style>
+</head>
+<body class="bg-white">
+
+<!-- 0. Навигационное меню -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-[10px] border-b border-slate-100 h-[70px] md:h-[80px] lg:h-[96px]">
+    <div class="flex items-center justify-between max-w-7xl mx-auto px-4 md:px-6 lg:px-8 h-full gap-2 md:gap-4 lg:gap-6">
+        
+        <div class="flex items-center gap-2 md:gap-3 shrink-0">
+            <a class="anim-nav-logo flex items-center hover:opacity-80 transition-opacity" href="#hero">
+                <span class="text-[14px] md:text-[16px] lg:text-[20px] xl:text-[22px] font-bold tracking-tighter text-[#0F172A] whitespace-nowrap">
+                    The Siberian Editorial
+                </span>
+            </a>
+            <span class="anim-nav-badge hidden xs:flex text-[10px] lg:text-[12px] font-bold tracking-widest uppercase bg-slate-100 px-2 py-1 rounded whitespace-nowrap">
+                Иркутск
+            </span>
+        </div>
+
+        <div class="hidden lg:flex gap-6 xl:gap-8 items-center justify-center flex-1">
+            <a class="anim-nav-link text-[#1E293B] hover:text-[#F59E0B] transition-colors font-medium text-[14px] xl:text-[16px]" href="#methodology">
+                Методика
+            </a>
+            <a class="anim-nav-link text-[#1E293B] hover:text-[#F59E0B] transition-colors font-medium text-[14px] xl:text-[16px]" href="#teachers">
+                Преподаватели
+            </a>
+            <a class="anim-nav-link text-[#1E293B] hover:text-[#F59E0B] transition-colors font-medium text-[14px] xl:text-[16px]" href="#pricing">
+                Стоимость
+            </a>
+            <a class="anim-nav-link text-[#1E293B] hover:text-[#F59E0B] transition-colors font-medium text-[14px] xl:text-[16px]" href="#logistics">
+                Платформа
+            </a>
+        </div>
+
+        <div class="flex items-center shrink-0">
+            <a class="anim-nav-cta bg-[#F59E0B] text-white px-3 md:px-5 lg:px-6 py-2 md:py-2.5 lg:py-3 rounded-button text-[12px] md:text-[14px] xl:text-[16px] font-bold uppercase hover:bg-amber-600 transition-all shadow-sm flex items-center justify-center whitespace-nowrap" href="#cta">
+                Консультация
+            </a>
+        </div>
+        
+    </div>
+</nav>
+
+<!-- 1. Hero -->
+<section class="relative pt-20 pb-24 md:pt-20 md:pb-40 lg:pt-48 lg:pb-52 xl:pt48 xl:pb-64 overflow-hidden bg-white" id="hero">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 grid grid-cols-12 gap-8 md:gap-10 lg:gap-12 items-center">
+        <div class="col-span-12 lg:col-span-7 z-10 reveal reveal-left">
+            <h1 class="text-[40px] md:text-[48px] lg:text-[56px] xl:text-[64px] font-[700] leading-[1.1] text-[#0F172A] mb-6 md:mb-8 anim-hero-title">Английский для тех, кто строит карьеру</h1>
+            <p class="text-[16px] md:text-[18px] xl:text-[20px] font-normal leading-[1.6] text-[#64748B] mb-8 md:mb-10 max-w-lg anim-hero-text">Персонализированный редакторский подход к изучению языка. Разработано для современных профессионалов в самом сердце Сибири.</p>
+            <div class="flex flex-wrap gap-3 md:gap-4 anim-hero-buttons">
+                <a class="bg-[#F59E0B] text-white px-6 md:px-8 lg:px-10 py-3.5 md:py-4 lg:py-5 rounded-button text-[15px] md:text-[16px] lg:text-[18px] font-bold uppercase hover:bg-accent-hover hover:shadow-lg transition-all flex items-center justify-center btn-pulse" href="#cta">Начать обучение</a>
+                <a class="text-primary font-semibold py-3.5 md:py-4 lg:py-5 px-5 md:px-6 flex items-center gap-2 group border-2 border-primary rounded-button hover:bg-primary hover:text-white transition-all text-[15px] md:text-[16px] lg:text-[18px]" href="#methodology">Наша методика</a>
+            </div>
+        </div>
+        <div class="col-span-12 lg:col-span-5 relative aspect-[4/5] w-full max-w-[220px] md:max-w-[440px] lg:max-w-none mx-auto lg:mx-0 reveal reveal-right">
+            <div class="absolute inset-0 bg-secondary-bg rounded-card overflow-hidden shadow-2xl">
+                <img alt="Профессионал в кафе Иркутска" class="w-full h-full object-cover anim-hero-img" src="/img/hero.jpg" />
+            </div>
+            <div class="absolute -bottom-4 -left-3 md:-bottom-6 md:-left-6 bg-white p-3 md:p-5 lg:p-6 rounded-card shadow-xl max-w-[150px] md:max-w-[220px] lg:max-w-[260px] border border-slate-100 anim-hero-testimonial">
+                <div class="flex gap-0.5 md:gap-1 text-accent mb-1.5 md:mb-2">
+                    <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6" style="font-variation-settings: 'FILL' 1;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" /></svg>
+                    <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6" style="font-variation-settings: 'FILL' 1;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" /></svg>
+                    <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6" style="font-variation-settings: 'FILL' 1;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" /></svg>
+                    <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6" style="font-variation-settings: 'FILL' 1;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" /></svg>
+                    <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6" style="font-variation-settings: 'FILL' 1;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m233-120 65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Z" /></svg>
+                </div>
+                <p class="text-[10px] md:text-[13px] lg:text-[14px] leading-[1.4] text-[#64748B] italic font-medium">"Самый профессиональный подход к обучению, который я встречал в Иркутске."</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 2. Блок эмпатии -->
+<section class="py-24 md:py-32 lg:py-48 xl:py-64 bg-secondary-bg">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+    <!-- Шапка секции -->
+    <div class="text-center mb-8 md:mb-10 lg:mb-12 xl:mb-16">
+      <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] font-[700] leading-[1.2] text-[#0F172A] mb-4 md:mb-5 lg:mb-6 anim-sec2-title">
+        Преодоление барьеров
+      </h2>
+      <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B] max-w-2xl mx-auto anim-sec2-subtitle">
+        Мы понимаем специфические трудности русскоговорящих профессионалов.
+      </p>
+    </div>
+    
+    <!-- Сетка карточек -->
+    <div class="grid grid-cols-12 gap-6 md:gap-6 lg:gap-8 xl:gap-8">
+      
+      <!-- Карточка 1: Языковой барьер -->
+      <div class="col-span-12 md:col-span-4 bg-white p-6 md:p-8 lg:p-10 xl:p-12 rounded-card shadow-[0_15px_35px_-10px_rgba(0,0,0,0.05)] border border-slate-100 glow-card card-hover anim-sec2-card-1">
+        <svg class="w-8 h-8 md:w-9 md:h-9 lg:w-10 lg:h-10 xl:w-12 xl:h-12 text-accent mb-4 md:mb-5 lg:mb-6 xl:mb-8" style="font-weight: 200;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M880-81 721-240H300q-24.75 0-42.37-17.63Q240-275.25 240-300v-80h440q24.75 0 42.38-17.63Q740-415.25 740-440v-280h80q24.75 0 42.38 17.62Q880-684.75 880-660v579ZM140-425l75-75h405v-320H140v395ZM80-280v-540q0-24.75 17.63-42.38Q115.25-880 140-880h480q24.75 0 42.38 17.62Q680-844.75 680-820v320q0 24.75-17.62 42.37Q644.75-440 620-440H240L80-280Zm60-220v-320 320Z" /></svg>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] leading-[1.3] text-[#0F172A] mb-2 md:mb-3 lg:mb-4">Языковой барьер</h3>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B]">
+          Забудьте о неловкости. Мы фокусируемся на естественных фразах, а не на зазубривании жестких грамматических правил.
+        </p>
+      </div>
+
+      <!-- Карточка 2: Дефицит времени -->
+      <div class="col-span-12 md:col-span-4 bg-white p-6 md:p-8 lg:p-10 xl:p-12 rounded-card shadow-[0_15px_35px_-10px_rgba(0,0,0,0.05)] border border-slate-100 glow-card card-hover anim-sec2-card-2">
+        <svg class="w-8 h-8 md:w-9 md:h-9 lg:w-10 lg:h-10 xl:w-12 xl:h-12 text-accent mb-4 md:mb-5 lg:mb-6 xl:mb-8" style="font-weight: 200;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m627-287 45-45-159-160v-201h-60v225l174 181ZM480-80q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-82 31.5-155t86-127.5Q252-817 325-848.5T480-880q82 0 155 31.5t127.5 86Q817-708 848.5-635T880-480q0 82-31.5 155t-86 127.5Q708-143 635-111.5T480-80Zm0-400Zm0 340q140 0 240-100t100-240q0-140-100-240T480-820q-140 0-240 100T140-480q0 140 100 240t240 100Z" /></svg>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] leading-[1.3] text-[#0F172A] mb-2 md:mb-3 lg:mb-4">Дефицит времени</h3>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B]">
+          Создано для плотных графиков. Микро-обучение и интенсивные циклы обратной связи от редакторов.
+        </p>
+      </div>
+
+      <!-- Карточка 3: Сложная лексика -->
+      <div class="col-span-12 md:col-span-4 bg-white p-6 md:p-8 lg:p-10 xl:p-12 rounded-card shadow-[0_15px_35px_-10px_rgba(0,0,0,0.05)] border border-slate-100 glow-card card-hover anim-sec2-card-3">
+        <svg class="w-8 h-8 md:w-9 md:h-9 lg:w-10 lg:h-10 xl:w-12 xl:h-12 text-accent mb-4 md:mb-5 lg:mb-6 xl:mb-8" style="font-weight: 200;" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M240-80v-172q-57-52-88.5-121.5T120-520q0-150 105-255t255-105q125 0 221.5 73.5T827-615l55 218q4 14-5 25.5T853-360h-93v140q0 24.75-17.62 42.37Q724.75-160 700-160H600v80h-60v-140h160v-200h114l-45-180q-24-97-105-158.5T480-820q-125 0-212.5 86.5T180-522.46q0 64.42 26.32 122.39Q232.65-342.09 281-297l19 18v199h-60Zm257-370Zm-48 76h60l3-44q12-2 22.47-8.46Q544.94-432.92 553-441l42 14 28-48-30-24q5-14 5-29t-5-29l30-24-28-48-42 14q-8.33-7.69-19.17-13.85Q523-635 512-638l-3-44h-60l-3 44q-11 3-21.83 9.15Q413.33-622.69 405-615l-42-14-28 48 30 24q-5 14-5 29t5 29l-30 24 28 48 42-14q8.06 8.08 18.53 14.54Q434-420 446-418l3 44Zm-19.5-104.38q-20.5-20.38-20.5-49.5t20.38-49.62q20.38-20.5 49.5-20.5t49.62 20.38q20.5 20.38 20.5 49.5t-20.38 49.62q-20.38 20.5-49.5 20.5t-49.62-20.38Z" /></svg>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] leading-[1.3] text-[#0F172A] mb-2 md:mb-3 lg:mb-4">Сложная лексика</h3>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B]">
+          Освойте вокабуляр вашей конкретной индустрии: от IT и технологий до глобальной логистики.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- 3. Методика -->
+    <section class="py-32 md:py-64 bg-white" id="methodology">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-12 gap-8 md:gap-10 lg:gap-16 items-center">
+            <div class="col-span-12 lg:col-span-7 anim-sec3-graphic w-full max-w-[220px] md:max-w-[440px] lg:max-w-none mx-auto lg:mx-0">
+                <div class="relative rounded-card overflow-hidden aspect-video shadow-2xl bg-primary/5">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-24 md:w-40 lg:w-64 h-24 md:h-40 lg:h-64 rounded-full border-[8px] md:border-[10px] lg:border-[12px] border-slate-100 flex items-center justify-center relative">
+                            <svg class="absolute inset-0 transform -rotate-90 w-full h-full">
+                                <circle cx="50%" cy="50%" fill="transparent" r="46%" stroke="#10B981" stroke-dasharray="290" stroke-dashoffset="58" stroke-width="12"></circle>
+                            </svg>
+                            <div class="text-center">
+                                <span class="text-2xl md:text-4xl lg:text-6xl font-extrabold text-primary">80%</span>
+                                <span class="block text-[8px] md:text-xs lg:text-sm font-bold uppercase tracking-widest text-success">Практики</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-2 md:bottom-4 lg:bottom-6 left-2 md:left-4 lg:left-6 flex gap-2 md:gap-3 lg:gap-4">
+                        <div class="bg-white/90 backdrop-blur p-1.5 md:p-2 lg:p-3 rounded-xl flex items-center gap-1.5 md:gap-2 lg:gap-3 shadow-sm">
+                            <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6 text-accent" data-icon="mic" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M408-453.92q-29-30.91-29-75.08v-251q0-41.67 29.44-70.83Q437.88-880 479.94-880t71.56 29.17Q581-821.67 581-780v251q0 44.17-29 75.08Q523-423 480-423t-72-30.92ZM480-651Zm-30 531v-136q-106-11-178-89t-72-184h60q0 91 64.29 153t155.5 62q91.21 0 155.71-62Q700-438 700-529h60q0 106-72 184t-178 89v136h-60Zm59.5-376.5Q521-510 521-529v-251q0-17-11.79-28.5T480-820q-17.42 0-29.21 11.5T439-780v251q0 19 11.5 32.5T480-483q18 0 29.5-13.5Z" /></svg>
+                            <span class="text-[8px] md:text-[10px] lg:text-xs font-bold text-primary">Speaking</span>
+                        </div>
+                        <div class="bg-white/90 backdrop-blur p-1.5 md:p-2 lg:p-3 rounded-xl flex items-center gap-1.5 md:gap-2 lg:gap-3 shadow-sm">
+                            <svg class="w-3 h-3 md:w-5 md:h-5 lg:w-6 lg:h-6 text-accent" data-icon="chat_bubble" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M80-80v-740q0-24 18-42t42-18h680q24 0 42 18t18 42v520q0 24-18 42t-42 18H240L80-80Zm134-220h606v-520H140v600l74-80Zm-74 0v-520 520Z" /></svg>
+                            <span class="text-[8px] md:text-[10px] lg:text-xs font-bold text-primary">Chatting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-span-12 lg:col-span-5 anim-sec3-text-block">
+                <h2 class="text-[32px] md:text-[48px] font-[700] leading-[1.2] text-[#0F172A] mb-8 anim-sec3-title">Меньше теории, больше результатов</h2>
+                <p class="text-[16px] md:text-[18px] font-normal leading-[1.6] text-[#1E293B] mb-8 anim-sec3-text">Мы отказались от учебников. Наша программа построена на «Редакторском цикле» — непрерывном производстве устной и письменной речи с экспертной доработкой.</p>
+                <ul class="space-y-6">
+                    <li class="flex items-start gap-4 anim-sec3-list-1">
+                        <svg class="w-6 h-6 text-success mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m421-298 283-283-46-45-237 237-120-120-45 45 165 166Zm59 218q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-156t86-127Q252-817 325-848.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82-31.5 155T763-197.5q-54 54.5-127 86T480-80Zm0-60q142 0 241-99.5T820-480q0-142-99-241t-241-99q-141 0-240.5 99T140-480q0 141 99.5 240.5T480-140Zm0-340Z" /></svg>
+                        <span class="text-[16px] md:text-[18px] font-[500] text-[#1E293B]">Симуляции реальных бизнес-кейсов</span>
+                    </li>
+                    <li class="flex items-start gap-4 anim-sec3-list-2">
+                        <svg class="w-6 h-6 text-success mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m421-298 283-283-46-45-237 237-120-120-45 45 165 166Zm59 218q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-156t86-127Q252-817 325-848.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82-31.5 155T763-197.5q-54 54.5-127 86T480-80Zm0-60q142 0 241-99.5T820-480q0-142-99-241t-241-99q-141 0-240.5 99T140-480q0 141 99.5 240.5T480-140Zm0-340Z" /></svg>
+                        <span class="text-[16px] md:text-[18px] font-[500] text-[#1E293B]">Работа над нюансами произношения</span>
+                    </li>
+                    <li class="flex items-start gap-4 anim-sec3-list-3">
+                        <svg class="w-6 h-6 text-success mt-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m421-298 283-283-46-45-237 237-120-120-45 45 165 166Zm59 218q-82 0-155-31.5t-127.5-86Q143-252 111.5-325T80-480q0-83 31.5-156t86-127Q252-817 325-848.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 82-31.5 155T763-197.5q-54 54.5-127 86T480-80Zm0-60q142 0 241-99.5T820-480q0-142-99-241t-241-99q-141 0-240.5 99T140-480q0 141 99.5 240.5T480-140Zm0-340Z" /></svg>
+                        <span class="text-[16px] md:text-[18px] font-[500] text-[#1E293B]">Контент под вашу специализацию</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- 4. Преподаватели -->
+<section class="py-24 md:py-32 lg:py-48 xl:py-64 bg-secondary-bg" id="teachers">
+  <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+    <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] font-[700] leading-[1.2] text-[#0F172A] mb-8 md:mb-10 lg:mb-12 xl:mb-16 text-center anim-sec4-title">
+      Глобальное мышление, сибирские корни
+    </h2>
+    
+    <div class="grid grid-cols-12 gap-6 md:gap-6 lg:gap-8 xl:gap-8">
+      
+      <!-- Карточка 1: Елена Соколова -->
+      <div class="col-span-12 md:col-span-4 text-center group reveal delay-100 card-hover image-zoom">
+        <div class="mb-6 md:mb-8 lg:mb-10 xl:mb-12 overflow-hidden rounded-card aspect-[4/5] shadow-lg max-w-[220px] md:max-w-none mx-auto anim-sec4-img-1">
+          <img alt="Елена Соколова" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="/img/teacher-elena.jpg" />
+        </div>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-1 md:mb-2 anim-sec4-name-1">Елена Соколова</h3>
+        <span class="text-accent font-bold text-[12px] md:text-[13px] lg:text-[14px] tracking-wide uppercase mb-2 md:mb-3 block anim-sec4-exp-1">12 лет опыта</span>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B] anim-sec4-desc-1">Эксперт в корпоративных коммуникациях и академическом английском.</p>
+      </div>
+
+      <!-- Карточка 2: Джеймс Миллер -->
+      <div class="col-span-12 md:col-span-4 text-center group reveal delay-200 card-hover image-zoom">
+        <div class="mb-6 md:mb-8 lg:mb-10 xl:mb-12 overflow-hidden rounded-card aspect-[4/5] shadow-lg max-w-[220px] md:max-w-none mx-auto anim-sec4-img-2">
+          <img alt="Джеймс Миллер" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="/img/teacher-james.jpg" />
+        </div>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-1 md:mb-2 anim-sec4-name-2">Джеймс Миллер</h3>
+        <span class="text-accent font-bold text-[12px] md:text-[13px] lg:text-[14px] tracking-wide uppercase mb-2 md:mb-3 block anim-sec4-exp-2">8 лет опыта</span>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B] anim-sec4-desc-2">Кембриджский сертифицированный специалист с фокусом на IT и Tech сектор.</p>
+      </div>
+
+      <!-- Карточка 3: Марина Петрова -->
+      <div class="col-span-12 md:col-span-4 text-center group reveal delay-300 card-hover image-zoom">
+        <div class="mb-6 md:mb-8 lg:mb-10 xl:mb-12 overflow-hidden rounded-card aspect-[4/5] shadow-lg max-w-[220px] md:max-w-none mx-auto anim-sec4-img-3">
+          <img alt="Марина Петрова" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="/img/teacher-marina.jpg" />
+        </div>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-1 md:mb-2 anim-sec4-name-3">Марина Петрова</h3>
+        <span class="text-accent font-bold text-[12px] md:text-[13px] lg:text-[14px] tracking-wide uppercase mb-2 md:mb-3 block anim-sec4-exp-3">10 лет опыта</span>
+        <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B] anim-sec4-desc-3">Специалист по английскому языку для логистики и международной торговли.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- 5. Отзывы -->
+    <section class="py-24 md:py-32 lg:py-48 xl:py-64 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 md:mb-14 lg:mb-16 gap-6 md:gap-8">
+                <div class="max-w-2xl">
+                    <h2 class="text-[28px] md:text-[36px] lg:text-[40px] xl:text-[48px] font-[700] leading-[1.2] text-white mb-4 md:mb-6 anim-sec5-title">Голоса успеха</h2>
+                    <p class="text-slate-400 text-[16px] lg:text-[17px] xl:text-[18px] font-normal leading-[1.6] anim-sec5-subtitle">Что говорят профессионалы Иркутска о нашем подходе.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4 md:gap-6 lg:gap-8 xl:gap-12">
+                <div class="bg-white/5 p-4 md:p-6 lg:p-8 xl:p-12 rounded-card border border-white/10 backdrop-blur-md relative reveal delay-100 glow-card card-hover anim-sec5-card-1">
+                    <span class="text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-accent/20 absolute top-3 left-3 md:top-5 md:left-5 lg:top-8 lg:left-8 font-serif leading-none">"</span>
+                    <p class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-[20px] font-normal italic leading-[1.6] text-white/90 mb-6 md:mb-8 relative z-10 anim-sec5-quote-1">"The Siberian Editorial изменил мой подход к встречам с клиентами. Теперь я не просто «выживаю» во время звонков, я руковожу ими."</p>
+                    <div class="flex items-center gap-3 md:gap-4">
+                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-slate-700 shrink-0"></div>
+                        <div class="min-w-0">
+                            <span class="block text-[14px] md:text-[16px] font-[700] text-[#F59E0B]">Александр К.</span>
+                            <span class="text-slate-400 text-[12px] md:text-[14px]">CTO, TechLogistics Иркутск</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/5 p-4 md:p-6 lg:p-8 xl:p-12 rounded-card border border-white/10 backdrop-blur-md relative reveal delay-200 glow-card card-hover anim-sec5-card-2">
+                    <span class="text-3xl md:text-4xl lg:text-5xl xl:text-6xl text-accent/20 absolute top-3 left-3 md:top-5 md:left-5 lg:top-8 lg:left-8 font-serif leading-none">"</span>
+                    <p class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-[20px] font-normal italic leading-[1.6] text-white/90 mb-6 md:mb-8 relative z-10 anim-sec5-quote-2">"Самое эффективное использование бюджета на обучение. Результаты в международной переписке были заметны мгновенно."</p>
+                    <div class="flex items-center gap-3 md:gap-4">
+                        <div class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-slate-700 shrink-0"></div>
+                        <div class="min-w-0">
+                            <span class="block text-[14px] md:text-[16px] font-[700] text-[#F59E0B]">Ольга С.</span>
+                            <span class="text-slate-400 text-[12px] md:text-[14px]">Операционный директор</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- 6. Цены -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] xl:py-[140px] bg-white" id="pricing">
+  <div class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 xl:px-12">
+    <!-- Заголовок секции -->
+    <div class="text-center mb-12 md:mb-16 lg:mb-14">
+      <h2 class="text-[24px] md:text-[28px] lg:text-[32px] xl:text-[36px] font-[700] leading-[1.2] text-[#0F172A] mb-4 anim-sec6-title">
+        Прозрачные инвестиции
+      </h2>
+      <p class="text-[14px] md:text-[16px] lg:text-[17px] xl:text-[18px] font-normal leading-[1.6] text-[#1E293B] anim-sec6-subtitle">
+        Выберите путь, соответствующий темпу вашей карьеры.
+      </p>
+    </div>
+    <!-- Сетка карточек -->
+    <div class="grid grid-cols-12 gap-4 md:gap-5 lg:gap-6 xl:gap-8 items-stretch">
+      <!-- Карточка 1: Базовый -->
+      <div class="col-span-12 md:col-span-4 bg-white p-5 md:p-4 lg:p-6 xl:p-8 rounded-card border border-slate-100 flex flex-col shadow-sm max-w-[220px] lg:max-w-none mx-auto reveal delay-100 glow-card card-hover anim-sec6-card-1">
+        <span class="text-[12px] md:text-[13px] lg:text-[14px] xl:text-[16px] font-normal text-[#64748B] uppercase tracking-widest mb-3 md:mb-2 lg:mb-3">Базовый</span>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-2 md:mb-1 lg:mb-2">Professional Core</h3>
+        <div class="text-[36px] md:text-[40px] lg:text-[44px] xl:text-[48px] font-[700] text-[#F59E0B] mb-6 md:mb-4 lg:mb-6 text-center">
+          8 500 <span class="text-[14px] md:text-[16px] lg:text-[17px] xl:text-[18px] font-medium text-text-muted block md:block lg:inline">/мес</span>
+        </div>
+        <ul class="space-y-3 md:space-y-2 lg:space-y-3 mb-8 md:mb-6 lg:mb-8 flex-grow">
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            2 сессии в неделю
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Групповая практика (до 4 чел)
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Доступ к платформе
+          </li>
+        </ul>
+        <a class="w-full py-3.5 md:py-4 lg:py-4 xl:py-4.5 border-2 border-primary rounded-button text-[14px] md:text-[15px] lg:text-[16px] font-[700] hover:bg-primary hover:text-white transition-all block text-center px-4 anim-sec6-btn-1" href="#cta">
+          Начать
+        </a>
+      </div>
+      <!-- Карточка 2: Ускоренный (Рекомендуем) -->
+      <div class="col-span-12 md:col-span-4 bg-white p-5 md:p-4 lg:p-6 xl:p-8 rounded-card border-2 border-accent flex flex-col relative transform md:-translate-y-4 shadow-2xl max-w-[220px] lg:max-w-none mx-auto reveal delay-200 glow-card card-hover anim-sec6-card-2">
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent text-white font-bold text-[10px] md:text-[11px] lg:text-[12px] uppercase px-3 md:px-4 py-1 rounded-full">
+          Рекомендуем
+        </div>
+        <span class="text-[12px] md:text-[13px] lg:text-[14px] xl:text-[16px] font-normal text-[#F59E0B] uppercase tracking-widest mb-3 md:mb-2 lg:mb-3">Ускоренный</span>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-2 md:mb-1 lg:mb-2">Editorial Deep</h3>
+        <div class="text-[36px] md:text-[40px] lg:text-[44px] xl:text-[48px] font-[700] text-[#F59E0B] mb-6 md:mb-4 lg:mb-6 text-center">
+          14 900 <span class="text-[14px] md:text-[16px] lg:text-[17px] xl:text-[18px] font-medium text-text-muted block md:block lg:inline">/мес</span>
+        </div>
+        <ul class="space-y-3 md:space-y-2 lg:space-y-3 mb-8 md:mb-6 lg:mb-8 flex-grow">
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            3 сессии в неделю
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            1-on-1 редакторский разбор
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Доступ к VIP воркшопам
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Приоритетное расписание
+          </li>
+        </ul>
+        <a class="w-full py-3.5 md:py-4 lg:py-4 xl:py-4.5 bg-accent text-white rounded-button text-[14px] md:text-[15px] lg:text-[16px] font-[700] hover:bg-accent-hover shadow-lg transition-all block text-center px-4 anim-sec6-btn-2" href="#cta">
+          Выбрать Premium
+        </a>
+      </div>
+      <!-- Карточка 3: Индивидуальный -->
+      <div class="col-span-12 md:col-span-4 bg-white p-5 md:p-4 lg:p-6 xl:p-8 rounded-card border border-slate-100 flex flex-col shadow-sm max-w-[220px] lg:max-w-none mx-auto reveal delay-300 glow-card card-hover anim-sec6-card-3">
+        <span class="text-[12px] md:text-[13px] lg:text-[14px] xl:text-[16px] font-normal text-[#64748B] uppercase tracking-widest mb-3 md:mb-2 lg:mb-3">Индивидуальный</span>
+        <h3 class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[600] text-[#0F172A] mb-2 md:mb-1 lg:mb-2">Executive Solo</h3>
+        <div class="text-[36px] md:text-[40px] lg:text-[44px] xl:text-[48px] font-[700] text-[#F59E0B] mb-6 md:mb-4 lg:mb-6 text-center">
+          25 000 <span class="text-[14px] md:text-[16px] lg:text-[17px] xl:text-[18px] font-medium text-text-muted block md:block lg:inline">/мес</span>
+        </div>
+        <ul class="space-y-3 md:space-y-2 lg:space-y-3 mb-8 md:mb-6 lg:mb-8 flex-grow">
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            100% частный коучинг
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Персональный план развития
+          </li>
+          <li class="flex items-center gap-3 text-[14px] md:text-[15px] lg:text-[16px] leading-tight md:leading-snug lg:leading-snug">
+            <svg class="w-5 h-5 md:w-6 md:h-6 text-success shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M378-246 154-470l43-43 181 181 384-384 43 43-427 427Z" /></svg>
+            Поддержка в Slack 24/7
+          </li>
+        </ul>
+        <a class="w-full py-3.5 md:py-4 lg:py-4 xl:py-4.5 border-2 border-primary rounded-button text-[14px] md:text-[15px] lg:text-[16px] font-[700] hover:bg-primary hover:text-white transition-all block text-center px-4 anim-sec6-btn-3" href="#cta">
+          Консультация
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Логистика -->
+<section class="py-[60px] md:py-[80px] lg:py-[140px] xl:py-[220px] bg-secondary-bg overflow-hidden" id="logistics">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 xl:px-12">
+        <div class="grid grid-cols-12 gap-6 md:gap-8 lg:gap-10 xl:gap-12 items-center">
+            
+            <!-- Левая колонка: Текст (5 колонок) -->
+            <div class="col-span-12 lg:col-span-5">
+                <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] font-[700] leading-[1.2] text-[#0F172A] mb-4 md:mb-6 lg:mb-8 anim-sec7-title">
+                    Обучение без трения
+                </h2>
+                <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B] mb-8 md:mb-10 lg:mb-12 anim-sec7-text">
+                    Управляйте своим обучением через эксклюзивный портал. Отслеживайте прогресс, бронируйте сессии и получайте обратную связь в реальном времени.
+                </p>
+                
+                <!-- Фичи -->
+                <div class="space-y-6 md:space-y-7 lg:space-y-8">
+                    <!-- Фича 1: Умное расписание -->
+                    <div class="flex gap-4 md:gap-5 lg:gap-6 anim-sec7-feature-1">
+                        <div class="w-12 h-12 md:w-13 md:h-13 lg:w-14 lg:h-14 rounded-xl bg-white shadow-md flex items-center justify-center text-accent relative shrink-0">
+                            <svg class="w-5 h-5 md:w-6 md:h-6 lg:w-7 lg:h-7" data-icon="calendar_today" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M180-80q-24 0-42-18t-18-42v-620q0-24 18-42t42-18h65v-60h65v60h340v-60h65v60h65q24 0 42 18t18 42v620q0 24-18 42t-42 18H180Zm0-60h600v-430H180v430Zm0-490h600v-130H180v130Zm0 0v-130 130Z" /></svg>
+                        </div>
+                        <div class="shrink">
+                            <h4 class="text-[16px] md:text-[17px] lg:text-[18px] font-[700] text-[#0F172A] mb-1">Умное расписание</h4>
+                            <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B]">Синхронизация с Google и Outlook. Перенос занятий в один клик.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фича 2: Библиотека контента -->
+                    <div class="flex gap-4 md:gap-5 lg:gap-6 anim-sec7-feature-2">
+                        <div class="w-12 h-12 md:w-13 md:h-13 lg:w-14 lg:h-14 rounded-xl bg-white shadow-md flex items-center justify-center text-accent relative shrink-0">
+                            <svg class="w-5 h-5 md:w-6 md:h-6 lg:w-7 lg:h-7" data-icon="smartphone" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M260-40q-24.75 0-42.37-17.63Q200-75.25 200-100v-760q0-24 18-42t42-18h438q24.75 0 42.38 17.62Q758-884.75 758-860v150q18 3 30 16.95 12 13.96 12 31.63V-587q0 19-12 33t-30 17v437q0 24.75-17.62 42.37Q722.75-40 698-40H260Zm0-60h438v-760H260v760Zm0 0v-760 760Zm240-629q9-9 9-21t-9-21q-9-9-21-9t-21 9q-9 9-9 21t9 21q9 9 21 9t21-9Z" /></svg>
+                        </div>
+                        <div class="shrink">
+                            <h4 class="text-[16px] md:text-[17px] lg:text-[18px] font-[700] text-[#0F172A] mb-1">Библиотека контента</h4>
+                            <p class="text-[14px] md:text-[15px] lg:text-[16px] font-normal leading-[1.6] text-[#1E293B]">Архив всех ваших проверенных материалов и аудиозаписей.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая колонка: Изображение (7 колонок) -->
+            <div class="col-span-12 lg:col-span-7 relative anim-sec7-img">
+                <!-- Обёртка с ограничением ширины -->
+                <div class="w-full max-w-[220px] md:max-w-[440px] lg:max-w-none mx-auto lg:mx-0">
+                    <div class="bg-white p-3 md:p-4 rounded-card shadow-2xl border border-slate-200">
+                        <img alt="Скриншот платформы" class="rounded-xl w-full" src="/img/platform.jpg" />
+                    </div>
+                </div>
+                
+                <!-- Декоративный blur-круг (скрыт на мобилке) -->
+                <div class="hidden lg:block absolute -right-8 -bottom-8 w-48 h-48 lg:w-56 lg:h-56 xl:w-64 xl:h-64 bg-accent/10 rounded-full blur-3xl -z-10"></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- 8. CTA -->
+    <section class="py-24 md:py-32 lg:py-48 xl:py-64 bg-white" id="cta">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-primary rounded-[2rem] md:rounded-[3rem] p-6 md:p-12 lg:p-16 xl:p-24 flex flex-col md:flex-row gap-10 md:gap-12 lg:gap-16 items-center shadow-2xl relative overflow-hidden text-white">
+                <div class="md:w-1/2">
+                    <h2 class="text-[28px] md:text-[36px] lg:text-[40px] xl:text-[48px] font-[700] leading-[1.2] text-white mb-6 md:mb-8 anim-sec8-title">Готовы освоить язык <span class="text-accent">мирового бизнеса</span>?</h2>
+                    <p class="text-[16px] md:text-[18px] font-normal leading-[1.6] opacity-80 text-white/90 anim-sec8-subtitle">Запишитесь на диагностическую консультацию. Без давления, только профессиональный план вашего роста в Иркутске.</p>
+                </div>
+                <div class="md:w-1/2 w-full">
+                    <form id="consultationForm" class="bg-white/10 backdrop-blur-xl p-6 md:p-8 lg:p-10 rounded-card border border-white/20 space-y-4 md:space-y-6" action="https://formspree.io/f/mrenqgjq" method="POST">
+                        <div class="anim-sec8-field-1">
+                            <label class="block text-[12px] md:text-sm font-bold uppercase tracking-widest text-white/80 mb-2" for="nameInput">Имя</label>
+                            <input id="nameInput" name="name" required class="w-full bg-white border-none rounded-button focus:ring-2 focus:ring-accent h-12 md:h-14 px-4 shadow-inner text-[16px] font-normal placeholder-[#94A3B8] text-[#0F172A]" placeholder="Ваше имя" type="text" />
+                        </div>
+                        <div class="anim-sec8-field-2">
+                            <label class="block text-[12px] md:text-sm font-bold uppercase tracking-widest text-white/80 mb-2" for="phoneInput">Номер телефона</label>
+                            <input id="phoneInput" name="phone" required class="w-full bg-white border-none rounded-button focus:ring-2 focus:ring-accent h-12 md:h-14 px-4 shadow-inner text-[16px] font-normal placeholder-[#94A3B8] text-[#0F172A]" placeholder="+7 (___) ___ - __ - __" type="text" />
+                        </div>
+                        <input type="text" name="website" style="display:none" tabindex="-1" autocomplete="off">
+                        <input type="text" name="company" style="display:none" tabindex="-1" autocomplete="off">
+                        <input type="hidden" name="form_time" id="formTime" value="">
+                        <button id="consultationSubmitBtn" type="submit" class="w-full py-4 md:py-5 bg-accent text-[#0F172A] rounded-button text-[16px] md:text-[18px] font-[700] hover:bg-accent-hover transition-all mt-4 shadow-lg btn-pulse anim-sec8-btn">Записаться</button>
+                        <div id="formStatus" class="hidden text-center text-sm font-medium mt-4 p-3 rounded-xl border"></div>
+                    </form>
+                </div>
+                <div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+            </div>
+        </div>
+    </section>
+
+<!-- 9. Футер -->
+<footer class="bg-footer-bg py-16 md:py-20 lg:py-24 xl:py-28 px-4 md:px-6 lg:px-8 xl:px-12 text-white">
+    <div class="max-w-[1200px] mx-auto">
+        
+        <!-- Верхняя часть футера -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 mb-10 md:mb-12 lg:mb-16">
+            
+            <!-- Левая колонка: логотип, описание, адрес -->
+            <div>
+                <a class="text-[18px] md:text-[20px] lg:text-[22px] xl:text-[24px] font-[700] tracking-tighter text-white block mb-4 md:mb-5 lg:mb-6 hover:opacity-80 transition-opacity anim-footer-logo" href="#hero">
+                    The Siberian Editorial
+                </a>
+                <p class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] max-w-xs anim-footer-desc">
+                    Образование для глобальных профессионалов. Основано в Иркутске, работаем со всем миром.
+                </p>
+                <p class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] max-w-xs mt-2 md:mt-3 anim-footer-address">
+                    Иркутск, ул Маяковского, 11. Офис 12
+                </p>
+            </div>
+
+            <!-- Правая колонка: ссылки -->
+            <div class="md:flex md:flex-col md:items-end md:text-right">
+                <div class="flex flex-col gap-4 md:gap-5 lg:gap-6 anim-footer-links-vertical">
+                    <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-link-1" href="privacy.html">Политика конфиденциальности</a>
+                    <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-link-2" href="consent.html">Согласие на обработку персональных данных</a>
+                    <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-link-3" href="disclaimer.html">Не является публичной офертой</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Нижняя часть футера -->
+        <div class="pt-8 md:pt-10 border-t border-white/5 flex flex-col items-start md:items-center lg:flex-row lg:items-center gap-4 md:gap-6">
+            
+            <!-- Копирайт -->
+            <p class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] w-full text-left md:text-center lg:text-left lg:flex-1 anim-footer-copyright">
+                © 2026 The Siberian Editorial. Профессиональное обучение для лидеров.
+            </p>
+
+            <!-- Навигационные ссылки -->
+            <div class="flex flex-wrap gap-4 md:gap-6 lg:gap-8 justify-start md:justify-center lg:justify-end w-full lg:w-auto">
+                <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-nav-1" href="#methodology">Методика</a>
+                <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-nav-2" href="#teachers">Преподаватели</a>
+                <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-nav-3" href="#pricing">Стоимость</a>
+                <a class="text-[12px] md:text-[13px] lg:text-[14px] font-normal text-[#94A3B8] hover:text-white transition-colors anim-footer-nav-4" href="#logistics">Платформа</a>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
